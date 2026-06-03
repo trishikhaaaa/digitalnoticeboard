@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=" 1.0>
+    <link rel="stylesheet" href="styles.css">
+    <title>Notice Board</title>
+    <h1>Departmental Digital Notice Board</h1>
+</head>
+
+<body>
+    <header>
+        <button>Sign Out</button>
+    </header>
+    <select id="filterDropdown" onchange="filterItems()">
+        <option value="" selected disabled>Filter by</option>
+         <option value="all" selected>All</option>
+        <option value="exams">Exam</option>
+        <option value="events">Event</option>
+        <option value="placement">Placement</option>
+        <option value="project">Project</option>
+    </select>
+    <div id="itemList">
+        
+    </div>
+    <footer>
+        <p>&copy; 2025 NMAMIT All rights reserved</p>
+    </footer>
+    <script src="backend.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "1",
+    "title": "Mid-Sem Exams",
+    "description": "Mid-semester exams start from 10th Nov.",
+    "category": "exams",
+    "date": "2024-11-10"
+  },
+  {
+    "id": "2",
+    "title": "Placement Drive",
+    "description": "Infosys placement drive next week.",
+    "category": "placement",
+    "date": "2024-10-20"
+  },
+  {
+    "id":3,
+    "title":"MSE Lab is scheduled on 15th November",
+    "description":"Mid-Semester Examination for FEWD will be held on 15th November 2024. Please check the timetable and prepare accordingly.",
+    "category":"exams",
+    "date":"2024-11-15"
+  },
+  {
+    "id":4,
+    "title":"Guest Lecture on Web Development",
+    "description":"A guest lecture on modern web development practices will be held on 5th December 2024. All FEWD students are encouraged to attend.",
+    "category":"events",
+    "date":"2024-12-05"
+  },
+  {
+    "id":5,
+    "title":"Project Submission Deadline",
+    "description":"The final project submission for FEWD is due on 20th December 2024. Make sure to submit your projects on time.",
+    "category":"project",
+    "date":"2024-12-20"
+  },
+  {
+    "id":6,
+    "title":"Holiday Notice",
+    "description":"The college will remain closed on 25th December 2024 for Christmas holidays.",
+    "category":"events",
+    "date":"2024-12-25"
+  },
+  {
+    "id":7,
+    "title":"Internship Opportunities",
+    "description":"Several internship opportunities are available for FEWD students. Check the notice board for more details.",
+    "category":"placement",
+    "date":"2024-10-30"
+  },
+  {
+    "id":8,
+    "title":"Workshop on JavaScript Frameworks",
+    "description":"A workshop on popular JavaScript frameworks will be conducted on 12th November 2024.",
+    "category":"events",
+    "date":"2024-11-12"
+  },
+  {
+    "id":9,
+    "title":"Exam Results Announcement",
+    "description":"The results for the recent mid-semester exams will be announced on 1st December 2024.",
+    "category":"exams",
+    "date":"2024-12-01"
+  },
+  {
+    "id":10,
+    "title":"Career Counseling Session",
+    "description":"A career counseling session will be held on 15th November 2024 for FEWD students.",
+    "category":"placement",
+    "date":"2024-11-15"
+  },
+  {
+    "id":11,
+    "title":"Project Presentation Day",
+    "description":"The final project Presentation for FEWD is due on 17th Novenmber 2024. Make sure to be prepared.",
+    "category":"project",
+    "date":"2024-12-20"
+  }
+]
